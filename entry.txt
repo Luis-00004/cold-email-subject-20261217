@@ -1,0 +1,2 @@
+Formula: [Mutual] said you're chasing [their stated goal] — I mapped [specific leak] costing [number]. Want the [2-minute teardown]?
+Example: Ana said you're chasing demo bookings — I mapped the checkout leak costing 40 signups/month. Want the 2-minute teardown?
